@@ -15,6 +15,7 @@ GO
 
 -- Q1. [Simple] The principal wants to see the complete Departments table, with every column.
 --     Table: Departments
+select * from Departments
 
 
 -- Q2. [Simple] The exam cell needs a list of all students showing only StudentId, FirstName, LastName and Email.
@@ -103,43 +104,51 @@ select firstname, ExperienceYears / 12 as ExperienceMonths from Teachers
 -- HW8. [Medium] A BE degree takes 4 years. Show each student's FirstName, AdmissionYear, and the year
 --      they are expected to graduate in a column called GraduationYear.
 --      Table: Students
-
+select firstname, admissionyear as GraduationYear from Students
 
 
 -- HW9. [Medium] Show each teacher's full name (first name, a space, last name) in one column called
 --      TeacherName, along with their Designation.
 --      Table: Teachers
-
+select (firstname + ' ' + lastname) as TeacherName, Designation from Teachers
 
 -- HW10. [Medium] For the notice board, show every department in one column called Department,
 --       in the form  CSE - Computer Science and Engineering.
 --       Table: Departments
 
+select deptcode + ' - ' + deptname as Department from Departments
 
 -- HW11. [Medium] Show each student's FirstName and LastName, and one column called Location
 --       in the form  Mysuru, Karnataka.
 --       Table: Students
-
+select firstname, lastname, city as Location from students 
 
 -- HW12. [Medium] A month has 26 working days. Show each teacher's FirstName, monthly Salary, and the
 --       salary per working day in a column called DailySalary.
 --       Table: Teachers
+select firstname, salary / 12 as [Monthly Salary], salary / 12 / 26 as DailySalary from Teachers 
 
+select * from teachers
 
 -- HW13. [Medium] House rent allowance (HRA) is 20% of the monthly salary. Show each teacher's FirstName,
 --       Salary, the HRA amount in a column called HRA, and Salary plus HRA in a column called GrossSalary.
 --       Table: Teachers
-
+select 
+firstname, 
+salary, (salary / 12) * 20/100 as HRA,
+salary + ((salary / 12) * 20/100)  as GrossSalary 
+from Teachers 
 
 -- HW14. [Medium] Next year every student gets a 10% fee concession. Show each student's FirstName,
 --       FeesPaid this year, and the fee after the concession in a column called NextYearFees.
 --       Table: Students
-
+	select firstname, feespaid, feespaid - (feespaid * 10/100) as NextyearFees from Students  
+	select * from Students
 
 -- HW15. [Medium] Show each student's FirstName, LastName and Email with the headings
 --       [First Name], [Last Name] and [Email ID].
 --       Table: Students
-
+select firstname as [First Name], lastname as [Last Name], email as [Email ID] from Students
 
 -- HW16. [Complex] Make an email "To" line for every teacher in the form
 --       Lakshmi Iyer <lakshmi.iyer@faculty.example.edu>  in a column called EmailTo.
