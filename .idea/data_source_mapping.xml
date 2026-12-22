@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/SQLQuery1.sql" value="f2ee88a0-7fa7-41b8-bbfe-f77f82c38108" />
+    <file url="file://$PROJECT_DIR$/lms_01_SELECT_Questions.sql" value="f2ee88a0-7fa7-41b8-bbfe-f77f82c38108" />
+    <file url="file://$PROJECT_DIR$/lms_batch2_02_WHERE_Questions.sql" value="f2ee88a0-7fa7-41b8-bbfe-f77f82c38108" />
+    <file url="file://$PROJECT_DIR$/lms_batch2_03_AND_OR_NOT_Questions.sql" value="f2ee88a0-7fa7-41b8-bbfe-f77f82c38108" />
+    <file url="file://$PROJECT_DIR$/lms_batch2_04_ORDER_BY_Questions.sql" value="f2ee88a0-7fa7-41b8-bbfe-f77f82c38108" />
+    <file url="file://$PROJECT_DIR$/lms_batch2_05_DISTINCT_Questions.sql" value="f2ee88a0-7fa7-41b8-bbfe-f77f82c38108" />
+    <file url="file://$PROJECT_DIR$/lms_batch2_06_TOP_Questions.sql" value="f2ee88a0-7fa7-41b8-bbfe-f77f82c38108" />
+  </component>
+</project>
