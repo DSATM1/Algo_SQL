@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/SQL Server Management Studio 22/SQLQuery1.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SQL Server Management Studio 22/SQLQuery17Dec.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SQL Server Management Studio 22/SQLQuery17th_Dec.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SQL Server Management Studio 22/SQLQuery2.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SQL Server Management Studio 22/SQLQuery3.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SQL Server Management Studio 22/SQLQuery4.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SQL Server Management Studio 22/SQLQuery5.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SQL Server Management Studio 22/SQLQuery6.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/SQL Server Management Studio 22/SQLQuery7.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/lms_01_SELECT_Questions.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/lms_batch2_02_WHERE_Questions.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/lms_batch2_03_AND_OR_NOT_Questions.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/lms_batch2_04_ORDER_BY_Questions.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/lms_batch2_Setup.sql" dialect="TSQL" />
+    <file url="PROJECT" dialect="TSQL" />
+  </component>
+</project>
